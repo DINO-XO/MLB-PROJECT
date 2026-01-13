@@ -1,0 +1,113 @@
+/* ============================================
+   DASHBOARD LAYOUT - REFERENCE MATCH
+   Purple sidebar with icon navigation
+============================================ */
+
+.dashboard-container {
+    display: flex;
+    min-height: 100vh;
+    background: #E8E5F2;
+}
+
+/* ============================================
+   SIDEBAR
+============================================ */
+
+.dashboard-sidebar {
+    width: 90px;
+    background: linear-gradient(180deg, #5B4D8F 0%, #6B5D9F 100%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 24px 0;
+    box-shadow: 4px 0 12px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    height: 100vh;
+}
+
+.sidebar-content {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    flex: 1;
+    padding-top: 10px;
+}
+
+/* Sidebar Icons */
+.sidebar-icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.1);
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.sidebar-icon svg {
+    width: 24px;
+    height: 24px;
+    stroke-width: 2;
+}
+
+.sidebar-icon:hover {
+    background: rgba(255, 255, 255, 0.2);
+    color: #ffffff;
+    transform: translateX(4px);
+}
+
+.sidebar-icon.active {
+    background: #ffffff;
+    color: #5B4D8F;
+}
+
+/* Logout Icon at Bottom */
+.logout-icon {
+    margin-top: auto;
+    margin-bottom: 10px;
+}
+
+/* ============================================
+   MAIN CONTENT AREA
+============================================ */
+
+.dashboard-main {
+    flex: 1;
+    padding: 32px;
+    overflow-y: auto;
+}
+
+.dashboard-content {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* ============================================
+   RESPONSIVE
+============================================ */
+
+@media (max-width: 768px) {
+    .dashboard-sidebar {
+        width: 70px;
+        padding: 16px 0;
+    }
+
+    .sidebar-icon {
+        width: 44px;
+        height: 44px;
+    }
+
+    .sidebar-icon svg {
+        width: 20px;
+        height: 20px;
+    }
+
+    .dashboard-main {
+        padding: 20px 16px;
+    }
+}
